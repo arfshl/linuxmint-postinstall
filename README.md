@@ -9,7 +9,7 @@ Looks for [Windows version](https://github.com/arfshl/windows-postinstall)?
 - Adding App Shortcut to Desktop for easy access (Linux Mint only)
 - Enable Firewall (Block incoming connection by default)
 - Enable [zram](https://wiki.archlinux.org/title/Zram) with `zstd` compression
-- Setup DNS over TLS with systemd-resolved, using Cloudflare and ControlD Unfiltered
+- Setup DNS over TLS with systemd-resolved, using Cloudflare and NextDNS
 
 ## Pre-Installed Apps
 - Google Chrome

@@ -93,7 +93,7 @@ sudo apt install systemd-resolved -y
 echo "Enabling Encrypted DNS..."
 sudo tee -a /etc/systemd/resolved.conf > /dev/null <<EOF
 DNS=1.1.1.1#cloudflare-dns.com
-FallbackDNS=76.76.2.0#p0.freedns.controld.com
+FallbackDNS=45.90.28.0#dns.nextdns.io
 DNSOverTLS=yes
 Domains=~.
 ReadEtcHosts=yes
