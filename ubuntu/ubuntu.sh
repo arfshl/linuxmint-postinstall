@@ -15,26 +15,27 @@ sudo apt install -y google-chrome-stable
 xdg-settings set default-web-browser google-chrome.desktop
 echo "Google Chrome Installed"
 
-# Install OnlyOffice
-echo "Installing OnlyOffice as Microsoft Office replacement..."
-mkdir -p $HOME/pkgtmp
-wget https://github.com/ONLYOFFICE/DesktopEditors/releases/latest/download/onlyoffice-desktopeditors_amd64.deb -P $HOME/pkgtmp
+# Install Nextcloud Office
+echo "Installing Nextcloud Office as Microsoft Office replacement..."
+sudo install -d -m 0755 /etc/apt/keyrings
+sudo curl -fsSL https://download.nextcloud.com/office/repo/nextcloud-office.asc -o /etc/apt/keyrings/nextcloud-office.asc
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/nextcloud-office.asc] https://download.nextcloud.com/office/repo/deb stable main" | sudo tee /etc/apt/sources.list.d/nextcloud-office.list
+sudo apt-get update
 echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
-sudo apt install $HOME/pkgtmp/onlyoffice-desktopeditors_amd64.deb -y
-xdg-mime default onlyoffice-desktopeditors.desktop application/pdf
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.openxmlformats-officedocument.wordprocessingml.document
-xdg-mime default onlyoffice-desktopeditors.desktop application/msword
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.ms-word.document.macroEnabled.12
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.ms-excel
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.ms-excel.sheet.macroEnabled.12
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.ms-excel.sheet.binary.macroEnabled.12
-xdg-mime default onlyoffice-desktopeditors.desktop text/csv
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.openxmlformats-officedocument.presentationml.presentation
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.ms-powerpoint
-xdg-mime default onlyoffice-desktopeditors.desktop application/vnd.ms-powerpoint.presentation.macroEnabled.12
-rm -rf $HOME/pkgtmp/
-echo "OnlyOffice Installed"
+sudo apt-get install nextcloud-office-nextcloudoffice -y
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/pdf
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.openxmlformats-officedocument.wordprocessingml.document
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/msword
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.ms-word.document.macroEnabled.12
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.ms-excel
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.ms-excel.sheet.macroEnabled.12
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.ms-excel.sheet.binary.macroEnabled.12
+xdg-mime default nextcloud-office-nextcloudoffice.desktop text/csv
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.openxmlformats-officedocument.presentationml.presentation
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.ms-powerpoint
+xdg-mime default nextcloud-office-nextcloudoffice.desktop application/vnd.ms-powerpoint.presentation.macroEnabled.12
+echo "Nextcloud Office Installed"
 
 # Install spotify-client
 echo "Installing Spotify Client..."
@@ -50,8 +51,7 @@ sudo apt update
 echo "Installing System Tools..."
 echo "Installing VLC..."
 echo "Installing Microsoft fonts..."
-echo "ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true" | sudo debconf-set-selections
-sudo apt install vlc ttf-mscorefonts-installer cheese gnome-clocks mtp-tools winbind firefox software-properties-common software-properties-gtk -y
+sudo apt install vlc cheese gnome-clocks mtp-tools winbind software-properties-common software-properties-gtk -y
 sudo apt purge firefox-esr -y
 xdg-mime default vlc.desktop video/mp4
 xdg-mime default vlc.desktop video/x-matroska

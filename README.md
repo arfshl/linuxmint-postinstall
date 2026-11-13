@@ -13,7 +13,7 @@ Looks for [Windows version](https://github.com/arfshl/windows-postinstall)?
 
 ## Pre-Installed Apps
 - Google Chrome
-- [OnlyOffice](https://www.onlyoffice.com/download-desktop.aspx) as Microsoft Office replacement, but you can still access Office Online or Google Workspaces via web browser
+- [Nextcloud Office Desktop Editor](https://euro-office.github.io/documentation/installation) as Microsoft Office replacement, but you can still access Microsoft Office Online or Google Docs via web browser
 - VLC Media Player
 - Spotify Linux Client
 - GNOME Cheese/Kamoso (Camera App)
