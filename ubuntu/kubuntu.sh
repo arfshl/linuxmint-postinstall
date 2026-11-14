@@ -52,7 +52,7 @@ echo "Installing System Tools..."
 echo "Installing VLC..."
 echo "installing firefox..."
 echo "Installing Microsoft fonts..."
-sudo apt install vlc kamoso kclock winbind mtp-tools software-properties-common software-properties-gtk -y
+sudo apt install vlc kamoso kclock winbind mtp-tools software-properties-common software-properties-gtk krecorder -y
 sudo apt purge firefox-esr -y
 xdg-mime default vlc.desktop video/mp4
 xdg-mime default vlc.desktop video/x-matroska

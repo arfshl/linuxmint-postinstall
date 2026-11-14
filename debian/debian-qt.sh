@@ -68,7 +68,7 @@ sudo apt update
 echo "Installing System Tools..."
 echo "Installing VLC..."
 echo "Installing Microsoft fonts..."
-sudo apt install vlc kamoso kclock mtp-tools firefox winbind flatpak kde-config-flatpak plasma-discover-backend-flatpak plasma-discover plasma-discover-backend-fwupd -y
+sudo apt install vlc kamoso kclock mtp-tools firefox winbind flatpak kde-config-flatpak plasma-discover-backend-flatpak plasma-discover plasma-discover-backend-fwupd krecorder -y
 sudo apt purge firefox-esr -y
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 xdg-mime default vlc.desktop video/mp4

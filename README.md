@@ -13,11 +13,13 @@ Looks for [Windows version](https://github.com/arfshl/windows-postinstall)?
 
 ## Pre-Installed Apps
 - Google Chrome
+- Mozilla Firefox
 - [Nextcloud Office Desktop Editor](https://euro-office.github.io/documentation/installation) as Microsoft Office replacement, but you can still access Microsoft Office Online or Google Docs via web browser
 - VLC Media Player
 - Spotify Linux Client
 - GNOME Cheese/Kamoso (Camera App)
 - GNOME Clocks/KClock (Clock App)
+- GNOME Voice Recorder/Krecorder (Voice Recorder App)
 - Microsoft Corefonts (with `ttf-mscorefonts-installer` packages)
 - Flatpak and GNOME Software/KDE Discover (Script for Ubuntu flavor with Nosnap will get their snapd replaced with flatpak)
 - software-properties-common and software-properties-gtk (Ubuntu only)

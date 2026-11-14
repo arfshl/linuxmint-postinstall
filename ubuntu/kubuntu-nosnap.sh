@@ -58,7 +58,7 @@ echo "Installing System Tools..."
 echo "Installing VLC..."
 echo "installing firefox..."
 echo "Installing Microsoft fonts..."
-sudo apt install vlc kamoso kclock mtp-tools software-properties-common software-properties-gtk winbind kde-config-flatpak plasma-discover-backend-flatpak plasma-discover plasma-discover-backend-fwupd -y
+sudo apt install vlc kamoso kclock mtp-tools software-properties-common software-properties-gtk winbind kde-config-flatpak plasma-discover-backend-flatpak plasma-discover plasma-discover-backend-fwupd krecorder -y
 sudo apt purge firefox-esr -y
 xdg-mime default vlc.desktop video/mp4
 xdg-mime default vlc.desktop video/x-matroska

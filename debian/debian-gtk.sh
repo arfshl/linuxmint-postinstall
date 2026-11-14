@@ -69,7 +69,7 @@ sudo apt update
 echo "Installing System Tools..."
 echo "Installing VLC..."
 echo "Installing Microsoft fonts..."
-sudo apt install vlc cheese gnome-clocks mtp-tools firefox flatpak gnome-software gnome-software-plugin-flatpak winbind -y
+sudo apt install vlc cheese gnome-clocks mtp-tools firefox flatpak gnome-software gnome-software-plugin-flatpak winbind gnome-sound-recorder -y
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 sudo apt purge firefox-esr -y
 xdg-mime default vlc.desktop video/mp4

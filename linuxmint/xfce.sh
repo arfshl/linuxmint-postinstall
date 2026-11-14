@@ -69,7 +69,7 @@ echo "Installing System Tools..."
 echo "Installing VLC..."
 echo "Installing Microsoft fonts..."
 echo "Updating Mozilla Firefox..."
-sudo apt install vlc cheese gnome-clocks firefox winbind flatpak software-properties-common software-properties-gtk yaru-cinnamon-theme-gtk yaru-cinnamon-theme-icon ubuntucinnamon-wallpapers yaru-theme-sound -y
+sudo apt install vlc cheese gnome-clocks firefox winbind flatpak software-properties-common software-properties-gtk yaru-cinnamon-theme-gtk yaru-cinnamon-theme-icon ubuntucinnamon-wallpapers yaru-theme-sound gnome-sound-recorder -y
 flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
 xdg-mime default vlc.desktop video/mp4
 xdg-mime default vlc.desktop video/x-matroska
