@@ -69,7 +69,7 @@ Just copy-paste the commands to your terminal and execute. The script will autom
 
       curl -fssL https://raw.githubusercontent.com/arfshl/linuxmint-postinstall/refs/heads/main/debian/debian-qt.sh | sudo bash
 
-## Enable swap manually if not enabled by default (4GB is default size)
+#### Enable swap manually if not enabled by default (4GB is default size)
 
       sudo fallocate -l 4G /swapfile1 && sudo chmod 600 /swapfile1 && sudo mkswap /swapfile1 && sudo swapon /swapfile1 && echo '/swapfile1 none swap sw 0 0' | sudo tee -a /etc/fstab
       
@@ -77,7 +77,10 @@ Just copy-paste the commands to your terminal and execute. The script will autom
 
       sudo touch /swapfile1 && sudo chattr +C /swapfile1 && sudo dd if=/dev/zero of=/swapfile1 bs=1M count=4096 status=progress && sudo chmod 600 /swapfile1 && sudo mkswap /swapfile1 && sudo swapon /swapfile1 && echo '/swapfile1 none swap sw 0 0' | sudo tee -a /etc/fstab
 
-## VMware Tools
+#### Linux Mint Color render fix
+If your rendered image have wrong color, change the color profile on `Color > Add Profile > Artifex Software sRGB ICC Profile` then Reboot
+
+#### VMware Tools
 
 If you installing on VMware, use this command to install the drivers
 
