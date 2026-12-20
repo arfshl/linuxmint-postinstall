@@ -17,30 +17,10 @@ Components: main
 Signed-By: /etc/apt/keyrings/packages.mozilla.org.asc
 EOF
 
-# no snap installation or enforcing
-echo 'Configuring APT Pinning...'
-sudo tee /etc/apt/preferences.d/nativeapt > /dev/null <<EOF
-Package: firefox
-Pin: release o=Ubuntu
-Pin-Priority: -1
-
-Package: thunderbird
-Pin: release o=Ubuntu
-Pin-Priority: -1
-
-Package: chromium-browser
-Pin: release o=Ubuntu
-Pin-Priority: -1
-
-Package: snapd
-Pin: release o=Ubuntu
-Pin-Priority: -1
-EOF
-
 echo 'Done'
 
 # Install required tools
-sudo apt install vlc firefox-devedition adb btop htop lynx brasero wget curl nano git systemd-timesyncd gedit ufw gufw obs-studio systemd-zram-generator linux-headers-$(uname -r) build-essential libayatana-appindicator3-1 fastfetch software-properties-common software-properties-gtk libssl3 zsh zsh-autosuggestions zsh-syntax-highlighting fish cheese gnome-clocks yaru-cinnamon-theme-gtk yaru-cinnamon-theme-icon ubuntucinnamon-wallpapers yaru-theme-sound ubuntucinnamon-wallpapers-$(grep '^UBUNTU_CODENAME=' /etc/os-release | cut -d'=' -f2 | tr -d '"') -y
+sudo apt install vlc firefox-devedition adb btop htop lynx brasero wget curl nano git systemd-timesyncd gedit ufw gufw obs-studio systemd-zram-generator linux-headers-$(uname -r) build-essential libayatana-appindicator3-1 fastfetch software-properties-common software-properties-gtk libssl3 zsh zsh-autosuggestions zsh-syntax-highlighting fish gnome-snapshot gnome-clocks yaru-cinnamon-theme-gtk yaru-cinnamon-theme-icon ubuntucinnamon-wallpapers yaru-theme-sound ptyxis resources -y
 
 # disable apt pager
 echo 'Binary::apt::Pager "false";' | sudo tee -a  /etc/apt/apt.conf.d/99nopager
@@ -155,7 +135,7 @@ EOF
 
 # remove unused packages
 
-sudo apt remove firefox thunderbird libreoffice* -y --autoremove
+sudo apt remove thunderbird libreoffice* -y --autoremove
 
 # Enable swapfile with 4GB of size
 sudo fallocate -l 4G /swapfile1 && sudo chmod 600 /swapfile1 && sudo mkswap /swapfile1 && sudo swapon /swapfile1 && echo '/swapfile1 none swap sw 0 0' | sudo tee -a /etc/fstab

@@ -51,7 +51,7 @@ sudo apt update
 echo "Installing System Tools..."
 echo "Installing VLC..."
 echo "Installing Microsoft fonts..."
-sudo apt install vlc cheese gnome-clocks mtp-tools winbind software-properties-common software-properties-gtk gnome-sound-recorder -y
+sudo apt install vlc gnome-snapshot gnome-clocks mtp-tools winbind software-properties-common software-properties-gtk gnome-sound-recorder -y
 sudo apt purge firefox-esr -y
 xdg-mime default vlc.desktop video/mp4
 xdg-mime default vlc.desktop video/x-matroska
