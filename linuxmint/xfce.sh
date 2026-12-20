@@ -58,12 +58,6 @@ Components: main
 Signed-By: /etc/apt/keyrings/packages.mozilla.org.asc
 EOF
 
-sudo tee <<EOF > /etc/apt/preferences.d/mozilla
-Package: *
-Pin: origin packages.mozilla.org
-Pin-Priority: 1001
-EOF
-
 # Install VLC, UFW, GUFW, systemd-resolved, ttf-mscorefonts firefox
 echo "Installing System Tools..."
 echo "Installing VLC..."
