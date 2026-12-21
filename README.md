@@ -86,6 +86,13 @@ If you installing on VMware, use this command to install the drivers
 
       sudo apt install open-vm-tools-desktop -y
 
+#### Disable ptyxis session restore
+
+Ptyxis defaults to restoring your previous session's directory instead of detecting the folder passed by Nemo.
+1. Open Ptyxis.
+2. Click the Menu button (≡) in the top-right corner and select Preferences.
+3. Go to the Behavior tab and toggle Restore Session to Off.
+
 #### Set ptyxis as default terminal on thunar action (XFCE)
 1. Open Thunar and go to Edit > Configure Custom Actions... in the top menu.
 2. Select Open Terminal Here and click the Edit (pencil) icon.

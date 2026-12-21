@@ -21,6 +21,10 @@ echo 'Done'
 
 # Install required tools
 sudo apt install vlc firefox-devedition adb btop htop lynx brasero wget curl nano git systemd-timesyncd gedit ufw gufw obs-studio systemd-zram-generator linux-headers-$(uname -r) build-essential libayatana-appindicator3-1 fastfetch software-properties-common software-properties-gtk libssl3 zsh zsh-autosuggestions zsh-syntax-highlighting fish gnome-snapshot gnome-clocks yaru-cinnamon-theme-gtk yaru-cinnamon-theme-icon ubuntucinnamon-wallpapers yaru-theme-sound ptyxis resources -y
+# set ptyxis as default terminal emulator for Cinnamon and MATE
+gsettings set org.cinnamon.desktop.default-applications.terminal exec "ptyxis --new-window -d "
+gsettings set org.mate.applications-terminal exec "ptyxis --new-window -d "
+gsettings set org.gnome.Ptyxis restore-session false
 
 # disable apt pager
 echo 'Binary::apt::Pager "false";' | sudo tee -a  /etc/apt/apt.conf.d/99nopager

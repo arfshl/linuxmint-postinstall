@@ -70,6 +70,7 @@ xdg-mime default vlc.desktop video/x-matroska
 xdg-mime default vlc.desktop audio/mpeg
 xdg-mime default vlc.desktop video/hevc
 xdg-mime default vlc.desktop video/webm
+gsettings set org.gnome.Ptyxis restore-session false
 ln -s /usr/share/applications/vlc.desktop $HOME/Desktop/vlc.desktop
 ln -s /usr/share/applications/firefox.desktop $HOME/Desktop/firefox.desktop
 chmod -R 755 $HOME/Desktop/

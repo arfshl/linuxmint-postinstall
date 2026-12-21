@@ -74,6 +74,7 @@ xdg-mime default vlc.desktop video/webm
 # set ptyxis as default terminal emulator for Cinnamon and MATE
 gsettings set org.cinnamon.desktop.default-applications.terminal exec "ptyxis --new-window -d "
 gsettings set org.mate.applications-terminal exec "ptyxis --new-window -d "
+gsettings set org.gnome.Ptyxis restore-session false
 cp /usr/share/applications/vlc.desktop $HOME/Desktop/vlc.desktop
 cp /usr/share/applications/firefox.desktop $HOME/Desktop/firefox.desktop
 chmod -R 755 $HOME/Desktop/
@@ -87,7 +88,6 @@ sudo ufw default deny incoming
 sudo ufw default allow outgoing
 sudo ufw enable
 sudo ufw status verbose
-
 
 # Enable DNS-Over-TLS with systemd-resolved, Primary server is cloudflare and secondary is google
 echo "Updating systemd-resolved..."
