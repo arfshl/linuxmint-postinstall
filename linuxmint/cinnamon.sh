@@ -71,6 +71,9 @@ xdg-mime default vlc.desktop video/x-matroska
 xdg-mime default vlc.desktop audio/mpeg
 xdg-mime default vlc.desktop video/hevc
 xdg-mime default vlc.desktop video/webm
+# set ptyxis as default terminal emulator for Cinnamon and MATE
+gsettings set org.cinnamon.desktop.default-applications.terminal exec "ptyxis --new-window -d "
+gsettings set org.mate.applications-terminal exec "ptyxis --new-window -d "
 cp /usr/share/applications/vlc.desktop $HOME/Desktop/vlc.desktop
 cp /usr/share/applications/firefox.desktop $HOME/Desktop/firefox.desktop
 chmod -R 755 $HOME/Desktop/
