@@ -86,5 +86,10 @@ If you installing on VMware, use this command to install the drivers
 
       sudo apt install open-vm-tools-desktop -y
 
+#### Set ptyxis as default terminal on thunar action (XFCE)
+1. Open Thunar and go to Edit > Configure Custom Actions... in the top menu.
+2. Select Open Terminal Here and click the Edit (pencil) icon.
+3. Change the Command field to: `ptyxis --new-window -d %f`
+
 # Personal Setup
 I also post my own setup script [here](https://github.com/arfshl/linuxmint-postinstall/tree/main/personal-use)
